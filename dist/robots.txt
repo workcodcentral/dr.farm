@@ -1,0 +1,14 @@
+User-agent: *
+Allow: /
+
+# Allow all assets needed for rendering
+Allow: /assets/
+Allow: /*.js$
+Allow: /*.css$
+Allow: /*.png$
+Allow: /*.jpg$
+Allow: /*.jpeg$
+Allow: /*.webp$
+Allow: /*.ico$
+
+Sitemap: https://drfarmfabricators.co.ke/sitemap.xml

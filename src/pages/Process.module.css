@@ -1,0 +1,29 @@
+.list { display: flex; flex-direction: column; }
+
+.item {
+  display: grid;
+  grid-template-columns: 120px 1fr 1fr;
+  gap: 30px;
+  align-items: center;
+  padding: 38px 0;
+  border-top: 1px solid var(--line);
+  position: relative;
+}
+.item:last-child { border-bottom: 1px solid var(--line); }
+.item:hover .num { color: var(--ember); }
+.item:hover .line { width: calc(100% - 120px); }
+
+.num { font-family: 'Big Shoulders Display', sans-serif; font-size: 56px; font-weight: 800; color: var(--steel-dim); transition: color .4s; }
+.item h3 { font-size: 26px; font-weight: 700; text-transform: none; letter-spacing: 0; }
+.item p { color: var(--steel); font-size: 14.5px; line-height: 1.6; margin: 0; }
+.line { position: absolute; left: 120px; bottom: 0; height: 1px; width: 0; background: var(--ember); transition: width .6s var(--ease); }
+
+.cta { text-align: center; background: var(--plate); }
+.ctaH2 { font-size: clamp(38px, 5vw, 72px); max-width: 700px; margin: 22px auto 0; }
+.em { font-style: normal; color: var(--ember); }
+.ctaP { color: var(--steel); max-width: 460px; margin: 26px auto 40px; font-size: 15.5px; }
+
+@media (max-width: 640px) {
+  .item { grid-template-columns: 1fr; gap: 10px; }
+  .line { display: none; }
+}

@@ -1,0 +1,57 @@
+.footer { border-top: 1px solid var(--line); padding: 70px 5% 30px; }
+
+.grid {
+  display: grid;
+  grid-template-columns: 1.4fr 0.8fr 0.8fr 1fr;
+  gap: 40px;
+  padding-bottom: 50px;
+  border-bottom: 1px solid var(--line);
+}
+.grid h4 {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--steel);
+  margin: 0 0 18px;
+}
+.grid p { color: var(--steel); font-size: 14px; line-height: 1.7; max-width: 280px; margin: 0 0 6px; }
+.grid ul li { margin-bottom: 10px; }
+.grid ul li a { font-size: 14px; color: var(--offwhite); transition: color .25s; }
+.grid ul li a:hover { color: var(--ember); }
+
+.motto {
+  font-family: 'JetBrains Mono', monospace !important;
+  font-size: 10px !important;
+  letter-spacing: .1em;
+  color: var(--ember) !important;
+  text-transform: uppercase;
+  margin-top: 10px !important;
+}
+.contact { margin-top: 10px !important; }
+
+.bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 26px;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+.bottom span {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  color: var(--steel-dim);
+  letter-spacing: .05em;
+}
+.socials { display: flex; gap: 18px; }
+.socials a {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  color: var(--steel);
+  letter-spacing: .1em;
+}
+.socials a:hover { color: var(--ember); }
+
+@media (max-width: 980px) { .grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 640px) { .grid { grid-template-columns: 1fr; } }
